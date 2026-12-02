@@ -14,4 +14,5 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+Chalice created the book-analyzer-dev Lambda function to handle the API requests because it is the default handler for the API routes. The existing book-analyzer-dev-analyze_new_book function was created specifically to run the analyze_new_book background task, so Chalice needed a separate function to handle incoming HTTP requests.
+
